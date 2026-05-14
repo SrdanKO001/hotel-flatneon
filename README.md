@@ -1,4 +1,4 @@
-# The Flatiron Hotel
+# The Flatneon Hotel
 
 This is a hotel reservation app. Users can create an account with the hotel,
 check out the hotel's rooms, see what rooms are available for specific dates
@@ -26,9 +26,4 @@ to make via issue, email, or any other method with the owner of this repository.
 
 ## Author
 
-[Beth Urban](https://github.com/bethurban) - initial work.
-
-## License
-
-This project has been licensed under the MIT open source license:
-https://github.com/bethurban/flatiron-hotel/blob/master/LICENSE
+[Srdan KO](https://github.com/SrdanKO001) - initial work.
